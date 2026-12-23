@@ -49,6 +49,10 @@ Question text
 * Put a blank line between questions.
 * Write multiple-choice options as `- ` bullets directly under the question.
 
+When saving directly to the repository's mark folders (`1 Mark/`, `2 Mark/`, `3 Mark/`, `5 Mark/`):
+* Omit the `# Questions` and `## <N> Mark` headings inside each mark file.
+* Name files by year/paper without extra prefixes like `pta-` (e.g., `2019-20-1.md` and `2019-20-1_ta.md` in `1 Mark/`, and `2019-20-1.md` and `2019-20-1-ta.md` in `2 Mark/`, `3 Mark/`, `5 Mark/`).
+
 ## Rules
 
 1. **Keep the content verbatim from the PDF.**
@@ -74,7 +78,7 @@ Question text
    * Keep any caption or label text that is printed with the image as normal text.
    * If a question only asks the student to draw something and no image is printed, do not add a placeholder.
 8. **Tamil and English must align:** both outputs must contain the same number of questions in the same order, so they can be matched by index.
-9. Do not skip any question. If a character is unclear, keep your best reading and list it under "Notes". Do not silently guess.
+9. If a question or any critical character/value in it is unclear or clipped, skip the question and list it under "Notes". Do not guess.
 
 ## After the two code blocks, add a short "Notes" section with:
 
