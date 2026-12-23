@@ -1,0 +1,14 @@
+---
+choices:
+  - "$4\\ \\lambda$"
+  - "$5\\ \\lambda$"
+  - "$5/2\\ \\lambda$"
+answers:
+  - "$3\\ \\lambda$"
+---
+
+**When a metallic surface is illuminated with radiation of wavelength $\lambda$, the stopping potential is V. If the same surface is illuminated with radiation of wavelength $2\lambda$, the stopping potential is V/4. The threshold wavelength for the metallic surface is**
+
+---
+
+From Einstein's photoelectric equation, $eV = hc\left(\frac{1}{\lambda} - \frac{1}{\lambda_0}\right)$ and $e\frac{V}{4} = hc\left(\frac{1}{2\lambda} - \frac{1}{\lambda_0}\right)$. Eliminating $eV$ gives $\frac{3}{\lambda_0} = \frac{1}{\lambda}$, so $\lambda_0 = 3\lambda$.
