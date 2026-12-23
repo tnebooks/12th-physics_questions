@@ -45,5 +45,6 @@ Unless the user asks to write files directly into the topic folders, present the
 - **Topic counts** (how many questions fell into each topic).
 - **Notes** (any cross-topic or ambiguous classifications).
 
-If the user explicitly asks to save classified MCQ files into `questions/science/physics/<topic>/`:
-- Follow the repository's existing file convention: `<slug>.md` for English and `<slug>_ta.md` for Tamil, using YAML frontmatter with `choices:` and `answers:` when answers are provided or confirmed.
+If the user explicitly asks to save classified questions into `questions/science/physics/<topic>/`:
+- **Do not create new files.** Fit each classified question into the closest matching **existing** `.md` / `_ta.md` file in that topic folder and append it (keeping English and Tamil aligned).
+- Only create a new `<slug>.md` / `<slug>_ta.md` file if the topic folder has no existing files or the user explicitly asks for new files.
