@@ -1,15 +1,19 @@
 ---
 name: pdf-to-md
 description: >-
-  Extract every question from a bilingual (Tamil and English) question paper PDF
-  into two verbatim Markdown outputs (English first, then Tamil) with
+  Extract every question from a bilingual or monolingual (Tamil and/or English)
+  question paper PDF into two Markdown outputs (English first, then Tamil) with
   PDF-prefixed image placeholders and a Notes summary. Use when the user asks to
-  convert, extract, or transcribe a bilingual question paper PDF into Markdown.
+  convert, extract, or transcribe a question paper PDF into Markdown.
 ---
 
 # Pdf to md
 
-Extract every question from an attached bilingual (Tamil and English) question paper PDF and produce two Markdown outputs: one in English and one in Tamil.
+Extract every question from an attached question paper PDF (bilingual, English-only, or Tamil-only) and produce two Markdown outputs: one in English and one in Tamil.
+
+* If the PDF is **English-only**, extract the English questions verbatim and **translate them accurately into Tamil** for the Tamil output.
+* If the PDF is **Tamil-only**, extract the Tamil questions verbatim and **translate them accurately into English** for the English output.
+* If matching English and Tamil PDFs are provided for the same exam/district/year, use each source verbatim rather than translating.
 
 ## Output format
 
