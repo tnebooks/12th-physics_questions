@@ -1,0 +1,14 @@
+---
+choices:
+  - "(1/1999)(Eo sin(13x + 9y − 1999t)) (−9jˆ + 13iˆ)"
+  - "(1/1999)(Eo sin(13x + 9y − 1999t)) (13jˆ + 9iˆ)"
+  - "(1/1999)(Eo sin(13x + 9y − 1999t)) (13jˆ -9iˆ)"
+answers:
+  - "(1/1999)(Eo sin(13x + 9y − 1999t)) (−13jˆ + 9iˆ)"
+tags:
+  - "manarkeni"
+---
+15)Consider an electromagnetic wave propagating in free space. The electric field of the wave is given by E=E0 sin(13x+9y−1999t)kˆ . Find the magnetic field B vector of the EM wave.
+
+---
+The correct answer is (1/1999)(Eo sin(13x + 9y − 1999t)) (−13jˆ + 9iˆ).
