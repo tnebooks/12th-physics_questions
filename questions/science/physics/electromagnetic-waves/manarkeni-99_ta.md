@@ -1,10 +1,10 @@
 ---
 choices:
-  - "$\\\\vec{E}$"
-  - "$\\\\vec{H}$"
-  - "$\\\\vec{E}.\\\\vec{H}$"
+  - "$\\vec{E}$"
+  - "$\\vec{H}$"
+  - "$\\vec{E}.\\vec{H}$"
 answers:
-  - "$\\\\vec{E}\\\\times\\\\vec{H}$"
+  - "$\\vec{E}\\times\\vec{H}$"
 tags:
   - "manarkeni"
 ---

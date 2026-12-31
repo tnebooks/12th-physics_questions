@@ -1,6 +1,6 @@
 ---
 choices:
-  - "$\\\\frac{20}{n}$ m"
+  - "$\\frac{20}{n}$ m"
   - "$20+n$ m"
   - "$200n$ m"
 answers:

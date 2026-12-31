@@ -1,10 +1,10 @@
 ---
 choices:
-  - "$\\\\frac{2E}{c}$"
-  - "$\\\\frac{4E}{c}$"
-  - "$\\\\frac{E}{2c}$"
+  - "$\\frac{2E}{c}$"
+  - "$\\frac{4E}{c}$"
+  - "$\\frac{E}{2c}$"
 answers:
-  - "$\\\\frac{E}{c}$"
+  - "$\\frac{E}{c}$"
 tags:
   - "manarkeni"
 ---

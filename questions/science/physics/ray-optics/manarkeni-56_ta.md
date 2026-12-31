@@ -1,10 +1,10 @@
 ---
 choices:
-  - "$\\\\frac{1}{f}=\\\\frac{\\\\left(\\\\mu-1\\\\right)}{R}$"
-  - "$\\\\frac{1}{f}=-\\\\frac{R}{\\\\left(\\\\mu-1\\\\right)}$"
-  - "$\\\\frac{1}{f}=\\\\frac{R}{\\\\left(\\\\mu-1\\\\right)}$"
+  - "$\\frac{1}{f}=\\frac{\\left(\\mu-1\\right)}{R}$"
+  - "$\\frac{1}{f}=-\\frac{R}{\\left(\\mu-1\\right)}$"
+  - "$\\frac{1}{f}=\\frac{R}{\\left(\\mu-1\\right)}$"
 answers:
-  - "$\\\\frac{1}{f}=-\\\\frac{\\\\left(\\\\mu-1\\\\right)}{R}$"
+  - "$\\frac{1}{f}=-\\frac{\\left(\\mu-1\\right)}{R}$"
 tags:
   - "manarkeni"
 ---

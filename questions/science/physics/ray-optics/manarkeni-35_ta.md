@@ -1,10 +1,10 @@
 ---
 choices:
-  - "$3\\\\times10^8ms^{-1}$"
-  - "$3\\\\sqrt{3}\\\\times10^8ms^{-1}$"
-  - "$1.5\\\\times10^7ms^{-1}$"
+  - "$3\\times10^8ms^{-1}$"
+  - "$3\\sqrt{3}\\times10^8ms^{-1}$"
+  - "$1.5\\times10^7ms^{-1}$"
 answers:
-  - "$1.5\\\\times10^8ms^{-1}$"
+  - "$1.5\\times10^8ms^{-1}$"
 tags:
   - "manarkeni"
 ---

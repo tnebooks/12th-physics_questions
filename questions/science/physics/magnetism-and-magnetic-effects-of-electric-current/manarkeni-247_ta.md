@@ -1,10 +1,10 @@
 ---
 choices:
-  - "$KE=\\\\frac{\\\\left(rqB\\\\right)}{\\\\left(\\\\sqrt{2m}\\\\right)}$"
-  - "$KE=\\\\frac{\\\\left(rqB\\\\right)^3}{\\\\left(\\\\sqrt{2m}\\\\right)^3}$"
-  - "$KE=\\\\frac{\\\\left(rqB\\\\right)^2}{\\\\left(2m\\\\right)^2}$"
+  - "$KE=\\frac{\\left(rqB\\right)}{\\left(\\sqrt{2m}\\right)}$"
+  - "$KE=\\frac{\\left(rqB\\right)^3}{\\left(\\sqrt{2m}\\right)^3}$"
+  - "$KE=\\frac{\\left(rqB\\right)^2}{\\left(2m\\right)^2}$"
 answers:
-  - "$KE=\\\\frac{\\\\left(rqB\\\\right)^2}{\\\\left(\\\\sqrt{2m}\\\\right)^2}$"
+  - "$KE=\\frac{\\left(rqB\\right)^2}{\\left(\\sqrt{2m}\\right)^2}$"
 tags:
   - "manarkeni"
 ---

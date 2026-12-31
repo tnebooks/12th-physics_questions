@@ -1,10 +1,10 @@
 ---
 choices:
-  - "$i_c=\\\\sin^{-1}\\\\left(\\\\frac{n_1}{n_2}\\\\right)$"
-  - "$i_c=\\\\sin\\\\left(\\\\frac{n_1}{n_2}\\\\right)$"
-  - "$i_c=\\\\sin\\\\left(\\\\frac{n_2}{n_1}\\\\right)$"
+  - "$i_c=\\sin^{-1}\\left(\\frac{n_1}{n_2}\\right)$"
+  - "$i_c=\\sin\\left(\\frac{n_1}{n_2}\\right)$"
+  - "$i_c=\\sin\\left(\\frac{n_2}{n_1}\\right)$"
 answers:
-  - "$i_c=\\\\sin^{-1}\\\\left(\\\\frac{n_2}{n_1}\\\\right)$"
+  - "$i_c=\\sin^{-1}\\left(\\frac{n_2}{n_1}\\right)$"
 tags:
   - "manarkeni"
 ---

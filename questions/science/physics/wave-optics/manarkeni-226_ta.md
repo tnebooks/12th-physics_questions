@@ -1,10 +1,10 @@
 ---
 choices:
-  - "$\\\\frac{\\\\text{µ}d}{\\\\pi\\\\text{λ}}$"
-  - "$\\\\frac{\\\\text{λ}}{2\\\\text{µ}d}$"
-  - "$\\\\text{ }\\\\frac{2\\\\text{µ}d}{λ}$"
+  - "$\\frac{\\text{µ}d}{\\pi\\text{λ}}$"
+  - "$\\frac{\\text{λ}}{2\\text{µ}d}$"
+  - "$\\text{ }\\frac{2\\text{µ}d}{λ}$"
 answers:
-  - "$\\\\frac{4\\\\pi\\\\text{µ}d}{\\\\text{λ}}$"
+  - "$\\frac{4\\pi\\text{µ}d}{\\text{λ}}$"
 tags:
   - "manarkeni"
 ---

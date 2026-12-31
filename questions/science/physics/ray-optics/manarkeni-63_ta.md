@@ -1,10 +1,10 @@
 ---
 choices:
-  - "$\\\\sin i_c=\\\\mu$"
-  - "$\\\\mu=\\\\cos i_c$"
-  - "$\\\\mu=\\\\frac{1}{\\\\cos i_c}$"
+  - "$\\sin i_c=\\mu$"
+  - "$\\mu=\\cos i_c$"
+  - "$\\mu=\\frac{1}{\\cos i_c}$"
 answers:
-  - "$\\\\mu=\\\\frac{1}{\\\\sin i_c}$"
+  - "$\\mu=\\frac{1}{\\sin i_c}$"
 tags:
   - "manarkeni"
 ---

@@ -1,8 +1,8 @@
 ---
 choices:
   - "$e$"
-  - "$\\\\frac{e}{6}$"
-  - "$\\\\frac{6e}{12}$"
+  - "$\\frac{e}{6}$"
+  - "$\\frac{6e}{12}$"
 answers:
   - "$3e$"
 tags:

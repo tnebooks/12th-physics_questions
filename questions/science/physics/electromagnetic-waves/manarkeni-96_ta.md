@@ -1,10 +1,10 @@
 ---
 choices:
-  - "$\\\\frac{1}{\\\\sqrt{\\\\mu_0\\\\epsilon_0}}$"
-  - "$\\\\frac{2}{\\\\sqrt{\\\\mu_0\\\\epsilon_0}}$"
-  - "$\\\\sqrt{\\\\mu\\\\epsilon}$"
+  - "$\\frac{1}{\\sqrt{\\mu_0\\epsilon_0}}$"
+  - "$\\frac{2}{\\sqrt{\\mu_0\\epsilon_0}}$"
+  - "$\\sqrt{\\mu\\epsilon}$"
 answers:
-  - "$\\\\frac{1}{\\\\sqrt{\\\\mu\\\\epsilon}}$"
+  - "$\\frac{1}{\\sqrt{\\mu\\epsilon}}$"
 tags:
   - "manarkeni"
 ---

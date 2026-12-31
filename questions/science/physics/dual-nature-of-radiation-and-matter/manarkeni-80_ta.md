@@ -2,7 +2,7 @@
 choices:
   - "$K_R=K_V$"
   - "$K_R>K_V$"
-  - "$K_R\\\\approx K_V$"
+  - "$K_R\\approx K_V$"
 answers:
   - "$K_V>K_R$"
 tags:

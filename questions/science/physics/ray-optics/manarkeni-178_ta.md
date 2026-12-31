@@ -4,7 +4,7 @@ choices:
   - "sin¯¹ √3"
   - "sin¯¹ 4/3"
 answers:
-  - "sin¯¹ $\\\\frac{3\\\\sqrt{3}}{4}$"
+  - "sin¯¹ $\\frac{3\\sqrt{3}}{4}$"
 tags:
   - "manarkeni"
 ---

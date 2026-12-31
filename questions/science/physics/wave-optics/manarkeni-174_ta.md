@@ -1,10 +1,10 @@
 ---
 choices:
-  - "$\\\\frac{I_0}{8}$"
-  - "$\\\\frac{2I_0}{8}$"
+  - "$\\frac{I_0}{8}$"
+  - "$\\frac{2I_0}{8}$"
   - "$I_0$"
 answers:
-  - "$\\\\frac{3I_0}{8}$"
+  - "$\\frac{3I_0}{8}$"
 tags:
   - "manarkeni"
 ---

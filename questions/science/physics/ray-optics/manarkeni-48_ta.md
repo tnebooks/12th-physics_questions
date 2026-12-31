@@ -1,10 +1,10 @@
 ---
 choices:
-  - "$\\\\frac{1}{f}=\\\\frac{\\\\left(\\\\mu_1-\\\\mu_2\\\\right)}{\\\\mu_1}\\\\left[\\\\frac{1}{R_1}-\\\\frac{1}{R_2}\\\\right]$"
-  - "$\\\\frac{1}{f}=\\\\frac{\\\\left(\\\\mu_2-\\\\mu_1\\\\right)}{\\\\mu_2}\\\\left[\\\\frac{1}{R_1}-\\\\frac{1}{R_2}\\\\right]$"
-  - "$\\\\frac{1}{f}=\\\\frac{\\\\mu_1}{\\\\left(\\\\mu_2-\\\\mu_1\\\\right)}\\\\left[\\\\frac{1}{R_1}-\\\\frac{1}{R_2}\\\\right]$"
+  - "$\\frac{1}{f}=\\frac{\\left(\\mu_1-\\mu_2\\right)}{\\mu_1}\\left[\\frac{1}{R_1}-\\frac{1}{R_2}\\right]$"
+  - "$\\frac{1}{f}=\\frac{\\left(\\mu_2-\\mu_1\\right)}{\\mu_2}\\left[\\frac{1}{R_1}-\\frac{1}{R_2}\\right]$"
+  - "$\\frac{1}{f}=\\frac{\\mu_1}{\\left(\\mu_2-\\mu_1\\right)}\\left[\\frac{1}{R_1}-\\frac{1}{R_2}\\right]$"
 answers:
-  - "$\\\\frac{1}{f}=\\\\frac{\\\\left(\\\\mu_2-\\\\mu_1\\\\right)}{\\\\mu_1}\\\\left[\\\\frac{1}{R_1}-\\\\frac{1}{R_2}\\\\right]$"
+  - "$\\frac{1}{f}=\\frac{\\left(\\mu_2-\\mu_1\\right)}{\\mu_1}\\left[\\frac{1}{R_1}-\\frac{1}{R_2}\\right]$"
 tags:
   - "manarkeni"
 ---

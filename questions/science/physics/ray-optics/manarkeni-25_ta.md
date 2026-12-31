@@ -1,10 +1,10 @@
 ---
 choices:
   - "R = 2f'"
-  - "$\\\\text{R = f'}$"
-  - "$\\\\frac{R}{2}$ = f'"
+  - "$\\text{R = f'}$"
+  - "$\\frac{R}{2}$ = f'"
 answers:
-  - "$\\\\text{R = 4f'}$"
+  - "$\\text{R = 4f'}$"
 tags:
   - "manarkeni"
 ---

@@ -1,10 +1,10 @@
 ---
 choices:
-  - "$16.4\\\\times10^{-22}$ $\\text{kg ms}^{-1}$"
-  - "$4.4\\\\times10^{-22}$ $\\text{kg ms}^{-1}$"
-  - "$10.4\\\\times10^{-22}$ $\\text{kg ms}^{-1}$"
+  - "$16.4\\times10^{-22}$ $\\text{kg ms}^{-1}$"
+  - "$4.4\\times10^{-22}$ $\\text{kg ms}^{-1}$"
+  - "$10.4\\times10^{-22}$ $\\text{kg ms}^{-1}$"
 answers:
-  - "$14.4\\\\times10^{-22}$ $\\text{kg ms}^{-1}$"
+  - "$14.4\\times10^{-22}$ $\\text{kg ms}^{-1}$"
 tags:
   - "manarkeni"
 ---

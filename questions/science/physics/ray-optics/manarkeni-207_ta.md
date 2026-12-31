@@ -1,10 +1,10 @@
 ---
 choices:
-  - "$\\\\theta_c>\\\\theta$"
-  - "$\\\\theta_c=\\\\theta$"
-  - "$\\\\theta_c\\\\ge\\\\theta$"
+  - "$\\theta_c>\\theta$"
+  - "$\\theta_c=\\theta$"
+  - "$\\theta_c\\ge\\theta$"
 answers:
-  - "$\\\\theta_c<\\\\theta$"
+  - "$\\theta_c<\\theta$"
 tags:
   - "manarkeni"
 ---

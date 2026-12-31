@@ -1,9 +1,9 @@
 ---
 choices:
-  - "$\\\\frac{\\\\text{2π}}{h}$"
-  - "$\\\\frac{\\\\text{hπ}}{2}$"
+  - "$\\frac{\\text{2π}}{h}$"
+  - "$\\frac{\\text{hπ}}{2}$"
 answers:
-  - "$\\\\frac{h}{\\\\text{2π}}$"
+  - "$\\frac{h}{\\text{2π}}$"
 tags:
   - "manarkeni"
 ---

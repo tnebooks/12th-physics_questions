@@ -1,7 +1,7 @@
 ---
 choices:
   - "$K_{max}>eV_0$"
-  - "$K_{max}\\\\approx eV_0$"
+  - "$K_{max}\\approx eV_0$"
   - "$eV_0>K_{max}$"
 answers:
   - "$K_{max}=eV_0$"

@@ -2,9 +2,9 @@
 choices:
   - "$10^{-4}$ Wb"
   - "$10^{-5}$ Wb"
-  - "$2\\\\times10^{-4}$ Wb"
+  - "$2\\times10^{-4}$ Wb"
 answers:
-  - "$\\\\sqrt{3}\\\\times10^{-4}$ Wb"
+  - "$\\sqrt{3}\\times10^{-4}$ Wb"
 tags:
   - "manarkeni"
 ---

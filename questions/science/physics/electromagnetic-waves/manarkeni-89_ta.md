@@ -1,10 +1,10 @@
 ---
 choices:
-  - "$4\\\\text{î}+2\\\\text{ĵ}$"
-  - "$2\\\\text{î}-4\\\\text{ĵ}$"
-  - "$4\\\\text{î}-2\\\\text{ĵ}$"
+  - "$4\\text{î}+2\\text{ĵ}$"
+  - "$2\\text{î}-4\\text{ĵ}$"
+  - "$4\\text{î}-2\\text{ĵ}$"
 answers:
-  - "$2\\\\text{î}+4\\\\text{ĵ}$"
+  - "$2\\text{î}+4\\text{ĵ}$"
 tags:
   - "manarkeni"
 ---
