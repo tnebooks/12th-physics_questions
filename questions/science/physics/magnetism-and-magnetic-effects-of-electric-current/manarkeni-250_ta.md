@@ -1,7 +1,7 @@
 ---
 choices:
-  - "$\\\\frac{qaB_o}{2}$ N"
-  - "$\\\\frac{qaB_o}{4}$ N"
+  - "$\\frac{qaB_o}{2}$ N"
+  - "$\\frac{qaB_o}{4}$ N"
   - "$2qaB_o$ N"
 answers:
   - "$qaB_o$ N"

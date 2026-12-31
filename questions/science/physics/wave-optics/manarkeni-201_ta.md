@@ -2,9 +2,9 @@
 choices:
   - "$I$"
   - "$0$"
-  - "$\\\\frac{I}{4}$"
+  - "$\\frac{I}{4}$"
 answers:
-  - "$\\\\frac{I}{2}$"
+  - "$\\frac{I}{2}$"
 tags:
   - "manarkeni"
 ---

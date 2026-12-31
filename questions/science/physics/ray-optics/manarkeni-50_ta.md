@@ -1,10 +1,10 @@
 ---
 choices:
-  - "$f\\\\approx\\\\left(\\\\mu-1\\\\right)$"
-  - "$f\\\\text{∝}\\\\left(\\\\mu-1\\\\right)$"
-  - "$f=\\\\left(\\\\mu-1\\\\right)$"
+  - "$f\\approx\\left(\\mu-1\\right)$"
+  - "$f\\text{∝}\\left(\\mu-1\\right)$"
+  - "$f=\\left(\\mu-1\\right)$"
 answers:
-  - "$f\\\\text{∝}\\\\frac{1}{\\\\left(\\\\mu-1\\\\right)}$"
+  - "$f\\text{∝}\\frac{1}{\\left(\\mu-1\\right)}$"
 tags:
   - "manarkeni"
 ---

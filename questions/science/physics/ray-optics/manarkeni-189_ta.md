@@ -1,10 +1,10 @@
 ---
 choices:
-  - "$\\\\frac{200}{a^2b^2}+2ab$"
-  - "$\\\\frac{b^2a^2}{100}+2ab$"
-  - "$\\\\frac{400}{a^2b^2}+ab$"
+  - "$\\frac{200}{a^2b^2}+2ab$"
+  - "$\\frac{b^2a^2}{100}+2ab$"
+  - "$\\frac{400}{a^2b^2}+ab$"
 answers:
-  - "$\\\\frac{b^2a^2}{400}+2ab$"
+  - "$\\frac{b^2a^2}{400}+2ab$"
 tags:
   - "manarkeni"
 ---

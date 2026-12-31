@@ -1,10 +1,10 @@
 ---
 choices:
-  - "$\\\\frac{\\\\text{λ }}{1}$"
-  - "$\\\\frac{\\\\text{λ }}{2}$"
-  - "$\\\\frac{\\\\text{λ }}{3}$"
+  - "$\\frac{\\text{λ }}{1}$"
+  - "$\\frac{\\text{λ }}{2}$"
+  - "$\\frac{\\text{λ }}{3}$"
 answers:
-  - "$\\\\frac{\\\\text{λ }}{6}$"
+  - "$\\frac{\\text{λ }}{6}$"
 tags:
   - "manarkeni"
 ---

@@ -1,8 +1,8 @@
 ---
 choices:
   - "0.75 V"
-  - "$\\\\sqrt{0.75}$ eV"
-  - "$\\\\sqrt{0.75}$ V"
+  - "$\\sqrt{0.75}$ eV"
+  - "$\\sqrt{0.75}$ V"
 answers:
   - "0.75 eV"
 tags:

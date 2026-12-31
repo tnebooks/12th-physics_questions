@@ -1,8 +1,8 @@
 ---
 choices:
   - "$i=i_c$"
-  - "$i\\\\le i_c$"
-  - "$i\\\\approx i_c$"
+  - "$i\\le i_c$"
+  - "$i\\approx i_c$"
 answers:
   - "$i>i_c$"
 tags:
