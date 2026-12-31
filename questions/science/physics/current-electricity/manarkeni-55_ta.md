@@ -1,7 +1,7 @@
 ---
 choices:
   - "$P=VI$"
-  - "$P=\\\\frac{V^2}{R}$"
+  - "$P=\\frac{V^2}{R}$"
   - "$P=I^2R$"
 answers:
   - "$P=V^2R$"

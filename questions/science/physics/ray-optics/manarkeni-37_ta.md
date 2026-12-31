@@ -1,10 +1,10 @@
 ---
 choices:
-  - "$i_c=\\\\sin^{-1}\\\\left(\\\\frac{c}{v}\\\\right)$"
-  - "$i_c=\\\\sin\\\\left(\\\\frac{v}{c}\\\\right)$"
-  - "$i_c=\\\\sin\\\\left(\\\\frac{c}{v}\\\\right)$"
+  - "$i_c=\\sin^{-1}\\left(\\frac{c}{v}\\right)$"
+  - "$i_c=\\sin\\left(\\frac{v}{c}\\right)$"
+  - "$i_c=\\sin\\left(\\frac{c}{v}\\right)$"
 answers:
-  - "$i_c=\\\\sin^{-1}\\\\left(\\\\frac{v}{c}\\\\right)$"
+  - "$i_c=\\sin^{-1}\\left(\\frac{v}{c}\\right)$"
 tags:
   - "manarkeni"
 ---

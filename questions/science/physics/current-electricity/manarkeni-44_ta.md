@@ -1,7 +1,7 @@
 ---
 choices:
-  - "$R_1\\\\times R_2$"
-  - "$\\\\frac{R_1}{R_2}$"
+  - "$R_1\\times R_2$"
+  - "$\\frac{R_1}{R_2}$"
   - "$R_1-R_2$"
 answers:
   - "$R_1+R_2$"

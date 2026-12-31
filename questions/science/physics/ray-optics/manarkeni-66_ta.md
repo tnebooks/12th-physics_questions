@@ -1,10 +1,10 @@
 ---
 choices:
-  - "$\\\\angle2$"
-  - "$\\\\angle3$"
-  - "$\\\\angle4$"
+  - "$\\angle2$"
+  - "$\\angle3$"
+  - "$\\angle4$"
 answers:
-  - "$\\\\angle1$"
+  - "$\\angle1$"
 tags:
   - "manarkeni"
 ---

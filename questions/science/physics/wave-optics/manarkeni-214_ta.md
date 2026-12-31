@@ -1,10 +1,10 @@
 ---
 choices:
-  - "$\\\\delta=\\\\text{λ}\\\\times\\\\frac{\\\\text{ø}}{\\\\pi}$"
-  - "$\\\\delta=2\\\\pi\\\\text{ }\\\\times\\\\frac{\\\\text{ø}}{λ}$"
-  - "$λ=\\\\pi\\\\text{ }\\\\times\\\\frac{\\\\text{ø}}{\\\\delta}$"
+  - "$\\delta=\\text{λ}\\times\\frac{\\text{ø}}{\\pi}$"
+  - "$\\delta=2\\pi\\text{ }\\times\\frac{\\text{ø}}{λ}$"
+  - "$λ=\\pi\\text{ }\\times\\frac{\\text{ø}}{\\delta}$"
 answers:
-  - "$\\\\delta=\\\\text{λ}\\\\times\\\\frac{\\\\text{ø}}{2\\\\pi}$"
+  - "$\\delta=\\text{λ}\\times\\frac{\\text{ø}}{2\\pi}$"
 tags:
   - "manarkeni"
 ---

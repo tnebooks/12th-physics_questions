@@ -1,8 +1,8 @@
 ---
 choices:
-  - "$\\\\frac{mv}{qB}$"
+  - "$\\frac{mv}{qB}$"
   - "$qvB$"
-  - "$\\\\frac{qB}{mv}$"
+  - "$\\frac{qB}{mv}$"
 answers:
   - "0"
 tags:

@@ -2,7 +2,7 @@
 choices:
   - "50 A"
   - "5 A"
-  - "$\\\\frac{11}{9}$ A"
+  - "$\\frac{11}{9}$ A"
 answers:
   - "0.5 A"
 tags:

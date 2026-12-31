@@ -1,10 +1,10 @@
 ---
 choices:
-  - "$\\\\frac{n}{\\\\text{λ}}$"
-  - "$\\\\frac{\\\\text{λ}}{m}$"
-  - "$\\\\text{m+λ}$"
+  - "$\\frac{n}{\\text{λ}}$"
+  - "$\\frac{\\text{λ}}{m}$"
+  - "$\\text{m+λ}$"
 answers:
-  - "$n\\\\text{λ}$"
+  - "$n\\text{λ}$"
 tags:
   - "manarkeni"
 ---

@@ -1,10 +1,10 @@
 ---
 choices:
-  - "$\\\\delta=\\\\frac{\\\\theta}{2}$"
-  - "$\\\\delta=\\\\theta$"
-  - "$\\\\delta=3\\\\theta$"
+  - "$\\delta=\\frac{\\theta}{2}$"
+  - "$\\delta=\\theta$"
+  - "$\\delta=3\\theta$"
 answers:
-  - "$\\\\delta=2\\\\theta$"
+  - "$\\delta=2\\theta$"
 tags:
   - "manarkeni"
 ---

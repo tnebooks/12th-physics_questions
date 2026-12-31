@@ -1,10 +1,10 @@
 ---
 choices:
-  - "$\\\\frac{1}{f}=\\\\frac{1}{u}-\\\\frac{1}{v}$"
-  - "$\\\\frac{1}{f}=\\\\frac{1}{v}+\\\\frac{1}{u}$"
-  - "$f=\\\\frac{1}{v}-\\\\frac{1}{u}$"
+  - "$\\frac{1}{f}=\\frac{1}{u}-\\frac{1}{v}$"
+  - "$\\frac{1}{f}=\\frac{1}{v}+\\frac{1}{u}$"
+  - "$f=\\frac{1}{v}-\\frac{1}{u}$"
 answers:
-  - "$\\\\frac{1}{f}=\\\\frac{1}{v}-\\\\frac{1}{u}$"
+  - "$\\frac{1}{f}=\\frac{1}{v}-\\frac{1}{u}$"
 tags:
   - "manarkeni"
 ---

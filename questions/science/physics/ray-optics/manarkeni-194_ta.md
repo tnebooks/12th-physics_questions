@@ -1,10 +1,10 @@
 ---
 choices:
-  - "$\\\\frac{20zy}{z-y}$"
-  - "$\\\\frac{zy}{z+y}$"
-  - "$\\\\frac{y}{z-y}$"
+  - "$\\frac{20zy}{z-y}$"
+  - "$\\frac{zy}{z+y}$"
+  - "$\\frac{y}{z-y}$"
 answers:
-  - "$\\\\frac{zy}{z-y}$"
+  - "$\\frac{zy}{z-y}$"
 tags:
   - "manarkeni"
 ---

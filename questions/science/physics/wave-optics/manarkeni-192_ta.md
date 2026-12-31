@@ -1,10 +1,10 @@
 ---
 choices:
-  - "$\\\\text{µ}=\\\\tan^2i_p$"
-  - "$\\\\text{µ}=\\\\frac{1}{tani_p}$"
-  - "$\\\\text{µ}=\\\\frac{1}{\\\\tan^2i_p}$"
+  - "$\\text{µ}=\\tan^2i_p$"
+  - "$\\text{µ}=\\frac{1}{tani_p}$"
+  - "$\\text{µ}=\\frac{1}{\\tan^2i_p}$"
 answers:
-  - "$\\\\text{µ}=\\\\tan i_p$"
+  - "$\\text{µ}=\\tan i_p$"
 tags:
   - "manarkeni"
 ---

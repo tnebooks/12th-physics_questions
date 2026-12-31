@@ -1,10 +1,10 @@
 ---
 choices:
-  - "$\\\\frac{t\\\\left(v+3\\\\right)}{6}$ m"
-  - "$\\\\frac{t\\\\left(v+3\\\\right)}{4}$ m"
-  - "$\\\\frac{t\\\\left(v+3\\\\right)}{7}$ m"
+  - "$\\frac{t\\left(v+3\\right)}{6}$ m"
+  - "$\\frac{t\\left(v+3\\right)}{4}$ m"
+  - "$\\frac{t\\left(v+3\\right)}{7}$ m"
 answers:
-  - "$\\\\frac{t\\\\left(v+3t\\\\right)}{2}$ m"
+  - "$\\frac{t\\left(v+3t\\right)}{2}$ m"
 tags:
   - "manarkeni"
 ---

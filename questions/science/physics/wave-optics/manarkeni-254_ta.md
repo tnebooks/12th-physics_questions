@@ -1,10 +1,10 @@
 ---
 choices:
-  - "$90^{\\\\circ}$"
-  - "$45^{\\\\circ}$"
-  - "$60^{\\\\circ}$"
+  - "$90^{\\circ}$"
+  - "$45^{\\circ}$"
+  - "$60^{\\circ}$"
 answers:
-  - "$0^{\\\\circ}$"
+  - "$0^{\\circ}$"
 tags:
   - "manarkeni"
 ---

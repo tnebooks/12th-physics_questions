@@ -1,10 +1,10 @@
 ---
 choices:
-  - "$\\\\frac{n_2}{n_1}$"
-  - "$\\\\frac{\\\\log n_1}{\\\\log n_2}$"
-  - "$\\\\frac{\\\\log n_2}{\\\\log n_1}$"
+  - "$\\frac{n_2}{n_1}$"
+  - "$\\frac{\\log n_1}{\\log n_2}$"
+  - "$\\frac{\\log n_2}{\\log n_1}$"
 answers:
-  - "$\\\\frac{n_1}{n_2}$"
+  - "$\\frac{n_1}{n_2}$"
 tags:
   - "manarkeni"
 ---
